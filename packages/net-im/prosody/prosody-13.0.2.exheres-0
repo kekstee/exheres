@@ -3,7 +3,7 @@
 
 require \
     systemd-service [ systemd_files=[ prosody.service ] ] \
-    lua [ multibuild=false whitelist="5.1 5.2 5.3 5.4" ]
+    lua [ multibuild=false whitelist="5.2 5.3 5.4" ]
 
 SUMMARY="A lua based Jabber/XMPP server"
 HOMEPAGE="https://prosody.im"

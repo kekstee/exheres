@@ -24,3 +24,9 @@ DEPENDENCIES="
 # 'google::LogSeverity' [-fpermissive]
 RESTRICT="test"
 
+src_prepare() {
+    edo sed -e 's:${_PREFIX}/${_glog_CMake_DATADIR}/glog-modules.cmake:${CMAKE_INSTALL_FULL_DATAROOTDIR}/${_glog_CMake_DIR}/glog-modules.cmake:' \
+        -i "${CMAKE_SOURCE}"/CMakeLists.txt
+
+    cmake_src_prepare
+}
